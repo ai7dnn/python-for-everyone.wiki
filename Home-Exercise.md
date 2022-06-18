@@ -57,6 +57,20 @@ print(kwtest(**{'java':1, 'C++':2, 'python':3}))
 ## enumerate function
 
 ```python
+def test():
+    global g
+    i = 20
+    g = g + 1
+    i += 1
+
+i, g = 5, 20
+test()
+print(i, g)
+```
+
+## enumerate function
+
+```python
 lang = ['C', 'C++', 'Java', 'Python']
 for lg in enumerate(lang, start = 3):
     print('lst[{}]: {}'.format( lg[0], lg[1]))
